@@ -1,0 +1,14 @@
+# Request opt-outs from AI training and bulk dataset collection.
+User-agent: GPTBot
+User-agent: ClaudeBot
+User-agent: Google-Extended
+User-agent: Applebot-Extended
+User-agent: CCBot
+User-agent: Bytespider
+User-agent: meta-externalagent
+User-agent: Amazonbot
+Disallow: /
+
+# Allow crawlers not specifically restricted above.
+User-agent: *
+Allow: /

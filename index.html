@@ -1,0 +1,498 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="dark">
+  <meta name="theme-color" content="#101210">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
+  <title>Andrew Sussman — Support, code &amp; photography</title>
+  <meta name="description" content="Andrew Sussman. Customer service and IT support in Los Angeles, practical software projects, and landscape and macro photography.">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Andrew Sussman">
+  <meta property="og:description" content="Customer service, technical support, small software projects, and an interest in the natural world.">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='10' fill='%23101210'/%3E%3Cpath d='m15 21 12 11-12 11m20 0h14' stroke='%23a4c995' stroke-width='5' fill='none'/%3E%3C/svg%3E">
+  <!--
+    This page is dark by default and uses system fonts. No build step is needed.
+
+    PHOTOGRAPHS
+    Each gallery below has a commented example. Duplicate its <figure>, replace
+    the paths, write descriptive alt text, and set the real width and height.
+    Thumbnails load lazily; the larger image loads only when someone opens it.
+    Once a gallery has real images, remove hidden from its <section> and its
+    matching navigation link. Leave an empty gallery hidden for publication.
+    Publish resized copies with location/device metadata removed, not originals.
+    This page does not remove metadata from files for you.
+
+    PUBLIC EMAIL
+    Once your is-a.dev address works, replace YOUR_PUBLIC_ADDRESS in the
+    commented contact link near the form, then uncomment that link.
+    Your existing Formspree endpoint is preserved below. The form uses native
+    HTML submission, so Formspree handles its result and any verification step.
+  -->
+  <style>
+    :root {
+      color-scheme: dark;
+      --bg: #101210;
+      --surface: #171b17;
+      --ink: #e8ede5;
+      --text: #c7cec3;
+      --muted: #a0aa9b;
+      --line: #30382f;
+      --field: #74806e;
+      --accent: #a4c995;
+      --accent-hover: #c5e6b8;
+      --sans: "IBM Plex Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      --mono: "IBM Plex Mono", ui-monospace, "Cascadia Mono", "SFMono-Regular", Consolas, "Liberation Mono", monospace;
+    }
+    * { box-sizing: border-box; }
+    html { background: var(--bg); scroll-padding-top: 24px; scrollbar-gutter: stable; }
+    body { margin: 0; color: var(--text); background: var(--bg); font: 15px/1.65 var(--sans); -webkit-font-smoothing: antialiased; }
+    h1, h2, h3, p, figure, dl, dd { margin: 0; }
+    a { color: inherit; text-decoration-thickness: 1px; text-underline-offset: 4px; }
+    button, input, textarea { font: inherit; }
+    button { cursor: pointer; }
+    [hidden] { display: none !important; }
+    ::selection { color: var(--bg); background: var(--accent); }
+    :focus-visible { outline: 2px solid var(--accent); outline-offset: 4px; }
+    .skip-link { position: fixed; z-index: 10; top: 12px; left: 12px; padding: 10px 16px; color: var(--bg); background: var(--accent); transform: translateY(-200%); }
+    .skip-link:focus { transform: translateY(0); }
+    .layout { display: grid; grid-template-columns: 220px minmax(0, 1fr); gap: 64px; max-width: 1120px; margin: 0 auto; padding: 56px 32px 40px; }
+    .sidebar { position: sticky; top: 40px; align-self: start; min-width: 0; }
+    .prompt { margin-bottom: 7px; color: var(--muted); font: 12.5px/1.5 var(--mono); }
+    .prompt span { color: var(--accent); }
+    h1 { color: var(--ink); font-size: 23px; font-weight: 600; letter-spacing: -.02em; line-height: 1.35; }
+    .role { margin-top: 6px; color: var(--muted); font-size: 14px; }
+    .contact-links { display: grid; justify-items: start; gap: 3px; margin-top: 22px; font-size: 14px; }
+    .contact-links a { display: inline-flex; align-items: center; min-height: 28px; text-decoration: none; }
+    .contact-links a:hover { color: var(--accent-hover); text-decoration: underline; }
+    .location { margin-top: 3px; color: var(--muted); font: 12.5px/1.6 var(--mono); }
+    .button { display: inline-flex; justify-content: center; align-items: center; min-height: 44px; padding: 9px 15px; color: var(--bg); background: var(--accent); border: 1px solid var(--accent); border-radius: 4px; font-size: 14px; font-weight: 600; line-height: 1.4; text-decoration: none; }
+    .button:hover { background: var(--accent-hover); border-color: var(--accent-hover); }
+    .contact-cta { margin-top: 18px; }
+    .status { display: flex; gap: 8px; margin-top: 18px; color: var(--muted); font-size: 13px; line-height: 1.5; }
+    .status-dot { flex: 0 0 6px; height: 6px; margin-top: 7px; border-radius: 50%; background: var(--accent); }
+    .section-nav { display: grid; gap: 2px; margin-top: 26px; }
+    .section-nav a { display: flex; align-items: center; min-height: 30px; padding: 3px 8px 3px 12px; border-left: 2px solid transparent; color: var(--muted); font: 12.5px/1.6 var(--mono); text-decoration: none; overflow-wrap: anywhere; }
+    .section-nav a:hover { color: var(--ink); }
+    .section-nav a[aria-current="location"] { color: var(--accent); border-color: var(--accent); }
+    main { min-width: 0; }
+    main:focus { outline: none; }
+    section { margin-bottom: 46px; }
+    h2 { margin-bottom: 16px; color: var(--accent); font: 500 13px/1.6 var(--mono); overflow-wrap: anywhere; }
+    h2 .path-root { color: var(--muted); }
+    .headline { margin-bottom: 14px; color: var(--ink); font-size: 26px; font-weight: 600; letter-spacing: -.018em; line-height: 1.35; }
+    .lead { font-size: 16px; line-height: 1.7; }
+    .intro-note { margin-top: 12px; color: var(--muted); font-size: 14px; }
+    .intro-note a { color: var(--text); }
+    .jobs { display: grid; }
+    .job { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 5px 16px; padding: 15px 0; border-top: 1px solid var(--line); }
+    .job:first-child { padding-top: 0; border-top: 0; }
+    .job h3 { color: var(--ink); font-size: 15px; font-weight: 600; line-height: 1.5; }
+    .job h3 span { color: var(--muted); font-weight: 400; }
+    .job-date { padding-top: 2px; color: var(--muted); font: 12px/1.5 var(--mono); white-space: nowrap; }
+    .job p { grid-column: 1 / -1; color: var(--text); font-size: 14px; line-height: 1.6; }
+    .cards { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px; }
+    .card { display: flex; flex-direction: column; min-width: 0; background: var(--surface); border: 1px solid var(--line); border-radius: 4px; }
+    .card-header { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: baseline; gap: 4px 12px; padding: 12px 15px 10px; border-bottom: 2px solid var(--card-accent); }
+    .card-header h3 { color: var(--ink); font-size: 17px; font-weight: 600; }
+    .tag { color: var(--card-accent); font: 12px/1.5 var(--mono); overflow-wrap: anywhere; }
+    .card-body { display: flex; flex: 1; flex-direction: column; gap: 8px; padding: 13px 15px 15px; }
+    .card p { font-size: 14px; line-height: 1.55; }
+    .card .detail { color: var(--muted); font-size: 13px; }
+    .meta { margin-top: auto; padding-top: 3px; color: var(--muted); font: 12px/1.6 var(--mono); }
+    .project-links { display: flex; flex-wrap: wrap; gap: 4px 16px; }
+    .project-links a { display: inline-flex; align-items: center; min-height: 32px; color: var(--accent); font: 13px/1.5 var(--mono); text-decoration: none; }
+    .project-links a:hover { color: var(--accent-hover); text-decoration: underline; }
+    dl { display: grid; grid-template-columns: 90px minmax(0, 1fr); gap: 9px 16px; font-size: 14px; }
+    dt { padding-top: 2px; color: var(--muted); font: 12.5px/1.6 var(--mono); }
+    dd { min-width: 0; }
+    .section-intro { margin: -4px 0 16px; color: var(--muted); font-size: 14px; }
+    .gallery { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px 12px; }
+    .gallery-macro { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+    .photo { min-width: 0; }
+    .photo a { display: block; background: var(--surface); border-radius: 3px; }
+    .photo a:hover { outline: 1px solid var(--accent); outline-offset: 3px; }
+    .photo img { display: block; width: 100%; height: auto; border-radius: 3px; }
+    .photo figcaption { margin-top: 7px; color: var(--muted); font: 12px/1.5 var(--mono); }
+    .cf { margin-top: 20px; }
+    .cf-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 14px 12px; min-width: 0; margin: 0; padding: 0; border: 0; }
+    .cf label { display: grid; gap: 6px; min-width: 0; color: var(--text); font: 13px/1.5 var(--mono); }
+    .optional { color: var(--muted); font-size: 12px; }
+    .full { grid-column: 1 / -1; }
+    input, textarea { min-width: 0; width: 100%; padding: 10px 11px; color: var(--ink); background: var(--surface); border: 1px solid var(--field); border-radius: 4px; font: 16px/1.5 var(--sans); }
+    input { min-height: 44px; }
+    textarea { min-height: 120px; resize: vertical; }
+    .cf button { justify-self: start; }
+    .form-note { margin-top: 12px; color: var(--muted); font-size: 13px; }
+    .public-email { display: inline-block; margin-top: 12px; color: var(--accent); overflow-wrap: anywhere; }
+    footer { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 12px 24px; padding-top: 18px; border-top: 1px solid var(--line); color: var(--muted); font: 12px/1.6 var(--mono); }
+    footer a { display: inline-flex; align-items: center; min-height: 28px; }
+    .cursor { display: inline-block; width: 7px; height: 12px; margin-left: 5px; vertical-align: -1px; background: var(--accent); }
+    .photo-viewer { width: min(1100px, calc(100% - 32px)); max-height: calc(100vh - 32px); max-height: calc(100dvh - 32px); padding: 18px; color: var(--text); background: var(--bg); border: 1px solid var(--line); border-radius: 5px; }
+    .photo-viewer:not([open]) { display: none; }
+    .photo-viewer::backdrop { background: rgb(0 0 0 / .88); }
+    .viewer-top, .viewer-bottom { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 10px 16px; }
+    .viewer-top { margin-bottom: 12px; }
+    .viewer-top h2 { margin: 0; }
+    .viewer-controls { display: flex; gap: 8px; }
+    .viewer-button { display: inline-flex; align-items: center; justify-content: center; min-width: 44px; min-height: 44px; padding: 8px 12px; color: var(--ink); background: var(--surface); border: 1px solid var(--field); border-radius: 4px; font: 13px/1.5 var(--mono); }
+    .viewer-button:hover { border-color: var(--accent); color: var(--accent); }
+    .viewer-stage { display: grid; place-items: center; min-height: 120px; }
+    .viewer-stage img { display: block; max-width: 100%; max-height: 70vh; width: auto; height: auto; object-fit: contain; }
+    .viewer-status { padding: 16px; color: var(--muted); }
+    .viewer-bottom { margin-top: 12px; font-size: 14px; }
+    .viewer-bottom a { display: inline-flex; align-items: center; min-height: 32px; color: var(--accent); }
+    .viewer-count { color: var(--muted); font: 12px/1.6 var(--mono); }
+    body.photo-open { overflow: hidden; }
+    @media (min-width: 901px) and (max-height: 760px) {
+      .sidebar { position: static; }
+    }
+    @media (max-width: 980px) and (min-width: 901px) {
+      .layout { gap: 36px; grid-template-columns: 200px minmax(0, 1fr); }
+      .cards { grid-template-columns: minmax(0, 1fr); }
+    }
+    @media (max-width: 900px) {
+      .layout { grid-template-columns: minmax(0, 1fr); gap: 36px; max-width: 800px; padding: 32px 24px; }
+      .sidebar { position: static; }
+      .contact-links { display: flex; flex-wrap: wrap; align-items: center; gap: 4px 20px; margin-top: 14px; }
+      .location { margin: 0; }
+      .status { max-width: 42ch; margin-top: 14px; }
+      .section-nav { display: flex; flex-wrap: wrap; gap: 4px 14px; margin-top: 22px; padding-top: 16px; border-top: 1px solid var(--line); }
+      .section-nav a { min-height: 36px; padding: 4px 0; border-left: 0; border-bottom: 2px solid transparent; }
+      .headline { font-size: 25px; }
+    }
+    @media (max-width: 600px) {
+      .layout { padding: 28px 20px; }
+      section { margin-bottom: 38px; }
+      .headline { font-size: 23px; }
+      .cards { grid-template-columns: minmax(0, 1fr); }
+      .job { grid-template-columns: minmax(0, 1fr); }
+      .job-date { padding-top: 0; }
+      .cf-grid { grid-template-columns: minmax(0, 1fr); }
+      dl { grid-template-columns: minmax(0, 1fr); gap: 3px; }
+      dd { margin-bottom: 10px; }
+      .gallery { grid-template-columns: minmax(0, 1fr); }
+      .gallery-macro { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+      .photo-viewer { padding: 12px; }
+      .viewer-stage img { max-height: 60vh; }
+    }
+    @media print {
+      :root { color-scheme: light; --bg: #fff; --surface: #fff; --ink: #111; --text: #222; --muted: #444; --accent: #222; --line: #ccc; }
+      .layout { display: block; max-width: none; padding: 0; }
+      .sidebar { position: static; margin-bottom: 24px; }
+      .section-nav, .contact-cta, .cf, .skip-link, .photo-viewer, .cursor { display: none !important; }
+      .card, .job, .photo { break-inside: avoid; }
+      .tag { color: #333; }
+      .card-header { border-bottom-color: #777; }
+    }
+  </style>
+</head>
+<body>
+  <a class="skip-link" href="#content">Skip to content</a>
+  <div class="layout">
+    <aside class="sidebar" aria-label="About Andrew and site navigation">
+      <p class="prompt" aria-hidden="true"><span>~ $</span> whoami</p>
+      <h1>Andrew Sussman</h1>
+      <p class="role">Customer service &amp; IT support</p>
+      <div class="contact-links">
+        <a href="https://github.com/als93">github.com/als93</a>
+        <a href="#contact">Resume on request</a>
+        <span class="location">Los Angeles, CA</span>
+      </div>
+      <a class="button contact-cta" href="#contact">Contact me</a>
+      <p class="status"><span class="status-dot" aria-hidden="true"></span><span>Open to remote customer service, help desk and IT support roles</span></p>
+      <nav class="section-nav" aria-label="Sections">
+        <a href="#about">~/about</a>
+        <a href="#work">~/work</a>
+        <a href="#projects">~/projects</a>
+        <a href="#skills">~/skills</a>
+        <a href="#landscape" hidden>~/photos/landscape</a>
+        <a href="#macro" hidden>~/photos/macro</a>
+        <a href="#contact">~/contact</a>
+      </nav>
+    </aside>
+
+    <main id="content" tabindex="-1">
+      <section id="about" aria-labelledby="about-heading">
+        <h2 id="about-heading"><span class="path-root">~/</span>about</h2>
+        <p class="headline">I help people solve problems, especially tech problems.</p>
+        <p class="lead">I’ve worked in customer service for over a decade, from face-to-face service and team supervision to remote technical support. I help customers troubleshoot iOS, Android, Windows and macOS by phone, text and email, and I document fixes so the next person doesn’t have to start over.</p>
+        <p class="intro-note">Outside of work, I build <a href="#projects">small tools</a> and take landscape and macro photographs.</p>
+      </section>
+
+      <section id="work" aria-labelledby="work-heading">
+        <h2 id="work-heading"><span class="path-root">~/</span>work</h2>
+        <div class="jobs">
+          <article class="job">
+            <h3>Tovar Snow Professionals <span>· Vendor Relations, previously Operations Supervisor</span></h3>
+            <span class="job-date">2022 – 2026 · seasonal</span>
+            <p>Promoted to supervisor in ten months, then moved to Vendor Relations. Onboarded partners nationwide, kept compliance records current, and gave remote iOS, Android and PC support.</p>
+          </article>
+          <article class="job">
+            <h3>U-Tec <span>· Technical Support Specialist</span></h3>
+            <span class="job-date">2022 – 2023 · 1-year contract</span>
+            <p>Held a 98% satisfaction rating at 8 calls an hour, averaging under 5 minutes per call. Diagnosed smart-lock app and hardware install issues across iOS, Android, PC and Mac, and logged every resolution in Zendesk.</p>
+          </article>
+          <article class="job">
+            <h3>National Veteran Support <span>· Marketing Director</span></h3>
+            <span class="job-date">2019 – 2021</span>
+            <p>Promoted from Community Liaison within months. Moved outreach from in-person to digital during COVID-19, set up and integrated Zoho CRM, Google Ads and Analytics, and ran SEO, SEM and social media.</p>
+          </article>
+          <article class="job">
+            <h3>Hangers Cleaners <span>· Assistant Manager</span></h3>
+            <span class="job-date">2010 – 2019</span>
+            <p>Nine years serving customers face to face, rising from delivery driver to assistant manager. Resolved escalated complaints, trained new hires, managed schedules and built the company website.</p>
+          </article>
+        </div>
+      </section>
+
+      <section id="projects" aria-labelledby="projects-heading">
+        <h2 id="projects-heading"><span class="path-root">~/</span>projects</h2>
+        <div class="cards">
+          <article class="card" style="--card-accent: #9ab9d6">
+            <header class="card-header"><h3>LookOut</h3><span class="tag">in progress</span></header>
+            <div class="card-body">
+              <p>A map and catalog of public outdoor cameras, with tools to preserve their images. Browse available history and watch landscapes change over time.</p>
+              <p class="detail">Camera discovery, image archives and time-lapse playback.</p>
+              <p class="meta">JavaScript · Python</p>
+              <div class="project-links"><a href="https://github.com/als93/LookOut" aria-label="LookOut source code on GitHub">source ↗</a></div>
+            </div>
+          </article>
+          <article class="card" style="--card-accent: #adca99">
+            <header class="card-header"><h3>iNatSort</h3><span class="tag">live</span></header>
+            <div class="card-body">
+              <p>A keyboard-driven way to give unlabeled iNaturalist observations a broad identification, such as bird, plant or insect, so they’re easier for others to find.</p>
+              <p class="detail">Single-key labels, a six-second undo and duplicate-submission checks.</p>
+              <p class="meta">JavaScript</p>
+              <div class="project-links"><a href="https://als93.github.io/iNatSort/" aria-label="Open the iNatSort app">open app ↗</a><a href="https://github.com/als93/iNatSort" aria-label="iNatSort source code on GitHub">source ↗</a></div>
+            </div>
+          </article>
+          <article class="card" style="--card-accent: #c3a7d5">
+            <header class="card-header"><h3>Microsco.py</h3><span class="tag">desktop app</span></header>
+            <div class="card-body">
+              <p>A desktop app for USB microscopes. It shows the live view, measures what you’re looking at, and combines photos taken at different focus positions into one image.</p>
+              <p class="detail">Camera controls, measurements and focus stacking on Linux.</p>
+              <p class="meta">Python · Qt · OpenCV</p>
+              <div class="project-links"><a href="https://github.com/als93/Microsco.py" aria-label="Microsco.py source code on GitHub">source ↗</a></div>
+            </div>
+          </article>
+          <article class="card" style="--card-accent: #dcb38e">
+            <header class="card-header"><h3>SuperScroll</h3><span class="tag">Firefox add-on</span></header>
+            <div class="card-body">
+              <p>A browser add-on for pages that load a few results at a time. Press Start to scroll and click “Load more” automatically.</p>
+              <p class="detail">Detects “Load more” buttons in 11 languages. Collects no data.</p>
+              <p class="meta">JavaScript</p>
+              <div class="project-links"><a href="https://addons.mozilla.org/en-US/firefox/addon/superscroll/" aria-label="Install SuperScroll from Firefox Add-ons">install ↗</a><a href="https://github.com/als93/SuperScroll" aria-label="SuperScroll source code on GitHub">source ↗</a></div>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section id="skills" aria-labelledby="skills-heading">
+        <h2 id="skills-heading"><span class="path-root">~/</span>skills</h2>
+        <dl>
+          <dt>service</dt><dd>De-escalation, phone, text, email and in-person support, training new hires, vendor relationships</dd>
+          <dt>support</dt><dd>Remote troubleshooting, hardware installs, ticketing, documentation · iOS, Android, Windows, macOS, Linux</dd>
+          <dt>systems</dt><dd>Zendesk, Salesforce, RingCentral, 3CX, Microsoft Office and Teams, Google Workspace</dd>
+          <dt>code</dt><dd>Python, JavaScript, HTML/CSS, Git</dd>
+          <dt>education</dt><dd>A.S. in STEM, Los Angeles Pierce College, 2023</dd>
+        </dl>
+      </section>
+
+      <section id="landscape" aria-labelledby="landscape-heading" hidden>
+        <h2 id="landscape-heading"><span class="path-root">~/photos/</span>landscape</h2>
+        <p class="section-intro">Landscapes and outdoor scenes.</p>
+        <div class="gallery" data-gallery="Landscape photographs">
+          <!--
+          Add your web-sized photographs here. Example (replace all sample values):
+          <figure class="photo">
+            <a href="photos/landscape/01-large.webp" data-photo data-caption="Your caption">
+              <img src="photos/landscape/01.webp" width="1200" height="800"
+                loading="lazy" decoding="async" alt="Describe what is visible in your photograph">
+            </a>
+            <figcaption>Your caption</figcaption>
+          </figure>
+          -->
+        </div>
+      </section>
+
+      <section id="macro" aria-labelledby="macro-heading" hidden>
+        <h2 id="macro-heading"><span class="path-root">~/photos/</span>macro</h2>
+        <p class="section-intro">A closer look at small things.</p>
+        <div class="gallery gallery-macro" data-gallery="Macro photographs">
+          <!--
+          Add your web-sized photographs here. Preserve each image's real aspect ratio:
+          <figure class="photo">
+            <a href="photos/macro/01-large.webp" data-photo data-caption="Your caption">
+              <img src="photos/macro/01.webp" width="900" height="900"
+                loading="lazy" decoding="async" alt="Describe the subject and visible detail">
+            </a>
+            <figcaption>Your caption</figcaption>
+          </figure>
+          -->
+        </div>
+      </section>
+
+      <section id="contact" aria-labelledby="contact-heading">
+        <h2 id="contact-heading"><span class="path-root">~/</span>contact</h2>
+        <p class="lead">For employment opportunities, project questions or anything else, feel free to get in touch. My resume is available on request.</p>
+        <!-- Once your public address is ready, replace both placeholders and uncomment:
+        <a class="public-email" href="mailto:YOUR_PUBLIC_ADDRESS">YOUR_PUBLIC_ADDRESS</a>
+        -->
+        <form class="cf" id="cf" action="https://formspree.io/f/mnpvdbpd" method="POST">
+          <fieldset class="cf-grid" aria-label="Send a message">
+            <label for="contact-name">Name<input id="contact-name" name="name" autocomplete="name" required maxlength="200"></label>
+            <label for="contact-email">Email<input id="contact-email" type="email" name="email" autocomplete="email" required maxlength="254"></label>
+            <label for="contact-company"><span>Company <span class="optional">(optional)</span></span><input id="contact-company" name="company" autocomplete="organization" maxlength="200"></label>
+            <label class="full" for="contact-message">Message<textarea id="contact-message" name="message" rows="4" required maxlength="10000"></textarea></label>
+            <input type="text" name="_gotcha" tabindex="-1" autocomplete="off" hidden aria-hidden="true">
+            <input type="hidden" name="_subject" value="New message from your website">
+            <button class="button" type="submit">Send message</button>
+          </fieldset>
+          <p class="form-note">After sending, you’ll continue to Formspree for confirmation.</p>
+        </form>
+      </section>
+
+      <footer>
+        <span>Andrew Sussman · Los Angeles<span class="cursor" aria-hidden="true"></span></span>
+        <a href="https://github.com/als93">github.com/als93</a>
+      </footer>
+    </main>
+  </div>
+
+  <dialog class="photo-viewer" id="photo-viewer" aria-labelledby="viewer-title">
+    <div class="viewer-top">
+      <h2 id="viewer-title">Photograph</h2>
+      <button class="viewer-button" id="viewer-close" type="button" autofocus>Close <span aria-hidden="true">×</span></button>
+    </div>
+    <div class="viewer-stage">
+      <p class="viewer-status" id="viewer-status" role="status" aria-live="polite"></p>
+      <img id="viewer-image" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///ywAAAAAAQABAAACAUwAOw==" alt="" hidden>
+    </div>
+    <div class="viewer-bottom">
+      <div><p id="viewer-caption"></p><p class="viewer-count" id="viewer-count" aria-live="polite"></p></div>
+      <div class="viewer-controls">
+        <button class="viewer-button" id="viewer-previous" type="button" aria-label="Previous photograph">←</button>
+        <button class="viewer-button" id="viewer-next" type="button" aria-label="Next photograph">→</button>
+      </div>
+      <a id="viewer-original" target="_blank" rel="noopener noreferrer">Open image ↗</a>
+    </div>
+  </dialog>
+
+  <script>
+    (() => {
+      'use strict';
+
+      // Highlight the section in view. The links work normally without JavaScript.
+      const navigation = Array.from(document.querySelectorAll('.section-nav a')).map(link => ({
+        link, section: document.getElementById(link.hash.slice(1))
+      })).filter(({ link, section }) => section && !link.hidden && !section.hidden);
+      let framePending = false;
+      function updateNavigation() {
+        let current = 0;
+        const threshold = Math.min(180, window.innerHeight * 0.25);
+        navigation.forEach(({ section }, index) => {
+          if (section.getBoundingClientRect().top <= threshold) current = index;
+        });
+        if (window.scrollY > 0 && window.scrollY + window.innerHeight >= document.documentElement.scrollHeight - 4) {
+          current = navigation.length - 1;
+        }
+        navigation.forEach(({ link }, index) => {
+          if (index === current) link.setAttribute('aria-current', 'location');
+          else link.removeAttribute('aria-current');
+        });
+        framePending = false;
+      }
+      function scheduleNavigation() {
+        if (!framePending) {
+          framePending = true;
+          window.requestAnimationFrame(updateNavigation);
+        }
+      }
+      window.addEventListener('scroll', scheduleNavigation, { passive: true });
+      window.addEventListener('resize', scheduleNavigation);
+      window.addEventListener('load', scheduleNavigation);
+      updateNavigation();
+
+      // Optional larger photo viewer. Without dialog support, image links still work.
+      const dialog = document.getElementById('photo-viewer');
+      const photoLinks = Array.from(document.querySelectorAll('a[data-photo]'));
+      if (photoLinks.length && dialog && typeof dialog.showModal === 'function') {
+        const picture = document.getElementById('viewer-image');
+        const emptyImage = picture.getAttribute('src');
+        const status = document.getElementById('viewer-status');
+        const title = document.getElementById('viewer-title');
+        const caption = document.getElementById('viewer-caption');
+        const count = document.getElementById('viewer-count');
+        const original = document.getElementById('viewer-original');
+        const previous = document.getElementById('viewer-previous');
+        const next = document.getElementById('viewer-next');
+        let group = [];
+        let position = 0;
+        let opener = null;
+
+        function showPhotograph(index) {
+          position = (index + group.length) % group.length;
+          const link = group[position];
+          const thumbnail = link.querySelector('img');
+          picture.hidden = true;
+          status.hidden = false;
+          status.textContent = 'Loading photograph…';
+          picture.alt = thumbnail?.alt || 'Photograph';
+          caption.textContent = link.dataset.caption || '';
+          count.textContent = `${position + 1} / ${group.length}`;
+          original.href = link.href;
+          previous.hidden = next.hidden = group.length < 2;
+          picture.src = link.href;
+        }
+        picture.addEventListener('load', () => {
+          if (!dialog.open) return;
+          status.hidden = true;
+          picture.hidden = false;
+        });
+        picture.addEventListener('error', () => {
+          if (!dialog.open) return;
+          picture.hidden = true;
+          status.hidden = false;
+          status.textContent = 'This photograph couldn’t be loaded. You can try opening the image directly.';
+        });
+        photoLinks.forEach(link => {
+          link.setAttribute('aria-haspopup', 'dialog');
+          link.addEventListener('click', event => {
+            if (event.button !== 0 || event.ctrlKey || event.metaKey || event.shiftKey || event.altKey) return;
+            event.preventDefault();
+            const gallery = link.closest('[data-gallery]');
+            group = Array.from((gallery || document).querySelectorAll('a[data-photo]'));
+            opener = link;
+            title.textContent = gallery?.dataset.gallery || 'Photographs';
+            showPhotograph(group.indexOf(link));
+            dialog.showModal();
+            document.body.classList.add('photo-open');
+          });
+        });
+        document.getElementById('viewer-close').addEventListener('click', () => dialog.close());
+        previous.addEventListener('click', () => showPhotograph(position - 1));
+        next.addEventListener('click', () => showPhotograph(position + 1));
+        dialog.addEventListener('keydown', event => {
+          if (event.altKey || event.ctrlKey || event.metaKey) return;
+          if (event.key === 'ArrowLeft' || event.key === 'ArrowRight') {
+            event.preventDefault();
+            showPhotograph(position + (event.key === 'ArrowRight' ? 1 : -1));
+          }
+        });
+        dialog.addEventListener('click', event => {
+          const bounds = dialog.getBoundingClientRect();
+          if (event.target === dialog && (event.clientX < bounds.left || event.clientX > bounds.right || event.clientY < bounds.top || event.clientY > bounds.bottom)) dialog.close();
+        });
+        dialog.addEventListener('close', () => {
+          document.body.classList.remove('photo-open');
+          picture.hidden = true;
+          picture.src = emptyImage;
+          opener?.focus({ preventScroll: true });
+        });
+      }
+    })();
+  </script>
+</body>
+</html>
