@@ -6,30 +6,12 @@
   <meta name="color-scheme" content="dark">
   <meta name="theme-color" content="#101210">
   <meta name="referrer" content="strict-origin-when-cross-origin">
-  <title>Andrew Sussman — Support, code &amp; photography</title>
-  <meta name="description" content="Andrew Sussman. Customer service and IT support in Los Angeles, practical software projects, and landscape and macro photography.">
+  <title>Andrew Sussman — Customer Service &amp; IT Support</title>
+  <meta name="description" content="Andrew Sussman brings 10+ years in customer service, including IT and help desk support. Based in Los Angeles and open to remote roles.">
   <meta property="og:type" content="website">
-  <meta property="og:title" content="Andrew Sussman">
-  <meta property="og:description" content="Customer service, technical support, small software projects, and an interest in the natural world.">
+  <meta property="og:title" content="Andrew Sussman — Customer Service &amp; IT Support">
+  <meta property="og:description" content="Customer service, remote troubleshooting and digital marketing experience, plus a few tools I’ve built.">
   <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='10' fill='%23101210'/%3E%3Cpath d='m15 21 12 11-12 11m20 0h14' stroke='%23a4c995' stroke-width='5' fill='none'/%3E%3C/svg%3E">
-  <!--
-    This page is dark by default and uses system fonts. No build step is needed.
-
-    PHOTOGRAPHS
-    Each gallery below has a commented example. Duplicate its <figure>, replace
-    the paths, write descriptive alt text, and set the real width and height.
-    Thumbnails load lazily; the larger image loads only when someone opens it.
-    Once a gallery has real images, remove hidden from its <section> and its
-    matching navigation link. Leave an empty gallery hidden for publication.
-    Publish resized copies with location/device metadata removed, not originals.
-    This page does not remove metadata from files for you.
-
-    PUBLIC EMAIL
-    Once your is-a.dev address works, replace YOUR_PUBLIC_ADDRESS in the
-    commented contact link near the form, then uncomment that link.
-    Your existing Formspree endpoint is preserved below. The form uses native
-    HTML submission, so Formspree handles its result and any verification step.
-  -->
   <style>
     :root {
       color-scheme: dark;
@@ -64,7 +46,7 @@
     h1 { color: var(--ink); font-size: 23px; font-weight: 600; letter-spacing: -.02em; line-height: 1.35; }
     .role { margin-top: 6px; color: var(--muted); font-size: 14px; }
     .contact-links { display: grid; justify-items: start; gap: 3px; margin-top: 22px; font-size: 14px; }
-    .contact-links a { display: inline-flex; align-items: center; min-height: 28px; text-decoration: none; }
+    .contact-links a { display: inline-flex; align-items: center; min-height: 28px; text-decoration: underline; }
     .contact-links a:hover { color: var(--accent-hover); text-decoration: underline; }
     .location { margin-top: 3px; color: var(--muted); font: 12.5px/1.6 var(--mono); }
     .button { display: inline-flex; justify-content: center; align-items: center; min-height: 44px; padding: 9px 15px; color: var(--bg); background: var(--accent); border: 1px solid var(--accent); border-radius: 4px; font-size: 14px; font-weight: 600; line-height: 1.4; text-decoration: none; }
@@ -81,7 +63,7 @@
     section { margin-bottom: 46px; }
     h2 { margin-bottom: 16px; color: var(--accent); font: 500 13px/1.6 var(--mono); overflow-wrap: anywhere; }
     h2 .path-root { color: var(--muted); }
-    .headline { margin-bottom: 14px; color: var(--ink); font-size: 26px; font-weight: 600; letter-spacing: -.018em; line-height: 1.35; }
+    .headline { text-wrap: balance; margin-bottom: 14px; color: var(--ink); font-size: 26px; font-weight: 600; letter-spacing: -.018em; line-height: 1.35; }
     .lead { font-size: 16px; line-height: 1.7; }
     .intro-note { margin-top: 12px; color: var(--muted); font-size: 14px; }
     .intro-note a { color: var(--text); }
@@ -125,7 +107,6 @@
     textarea { min-height: 120px; resize: vertical; }
     .cf button { justify-self: start; }
     .form-note { margin-top: 12px; color: var(--muted); font-size: 13px; }
-    .public-email { display: inline-block; margin-top: 12px; color: var(--accent); overflow-wrap: anywhere; }
     footer { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 12px 24px; padding-top: 18px; border-top: 1px solid var(--line); color: var(--muted); font: 12px/1.6 var(--mono); }
     footer a { display: inline-flex; align-items: center; min-height: 28px; }
     .cursor { display: inline-block; width: 7px; height: 12px; margin-left: 5px; vertical-align: -1px; background: var(--accent); }
@@ -159,6 +140,7 @@
       .location { margin: 0; }
       .status { max-width: 42ch; margin-top: 14px; }
       .section-nav { display: flex; flex-wrap: wrap; gap: 4px 14px; margin-top: 22px; padding-top: 16px; border-top: 1px solid var(--line); }
+      .section-nav .nav-prefix { display: none; }
       .section-nav a { min-height: 36px; padding: 4px 0; border-left: 0; border-bottom: 2px solid transparent; }
       .headline { font-size: 25px; }
     }
@@ -197,28 +179,28 @@
       <p class="role">Customer service &amp; IT support</p>
       <div class="contact-links">
         <a href="https://github.com/als93">github.com/als93</a>
-        <a href="#contact">Resume on request</a>
+        <a href="#contact">Request my resume</a>
         <span class="location">Los Angeles, CA</span>
       </div>
       <a class="button contact-cta" href="#contact">Contact me</a>
       <p class="status"><span class="status-dot" aria-hidden="true"></span><span>Open to remote customer service, help desk and IT support roles</span></p>
       <nav class="section-nav" aria-label="Sections">
-        <a href="#about">~/about</a>
-        <a href="#work">~/work</a>
-        <a href="#projects">~/projects</a>
-        <a href="#skills">~/skills</a>
+        <a href="#about"><span class="nav-prefix" aria-hidden="true">~/</span>about</a>
+        <a href="#work"><span class="nav-prefix" aria-hidden="true">~/</span>work</a>
+        <a href="#projects"><span class="nav-prefix" aria-hidden="true">~/</span>projects</a>
+        <a href="#skills"><span class="nav-prefix" aria-hidden="true">~/</span>skills</a>
         <a href="#landscape" hidden>~/photos/landscape</a>
         <a href="#macro" hidden>~/photos/macro</a>
-        <a href="#contact">~/contact</a>
+        <a href="#contact"><span class="nav-prefix" aria-hidden="true">~/</span>contact</a>
       </nav>
     </aside>
 
     <main id="content" tabindex="-1">
       <section id="about" aria-labelledby="about-heading">
         <h2 id="about-heading"><span class="path-root">~/</span>about</h2>
-        <p class="headline">I help people solve problems, especially tech problems.</p>
-        <p class="lead">I’ve worked in customer service for over a decade, from face-to-face service and team supervision to remote technical support. I help customers troubleshoot iOS, Android, Windows and macOS by phone, text and email, and I document fixes so the next person doesn’t have to start over.</p>
-        <p class="intro-note">Outside of work, I build <a href="#projects">small tools</a> and take landscape and macro photographs.</p>
+        <p class="headline">10+ years in customer service, including IT and help desk support</p>
+        <p class="lead">I’ve handled complaints at a dry cleaner’s counter and walked customers through smart lock setup over the phone. At U-Tec, I maintained a 98% customer satisfaction rating and documented fixes in Zendesk so customers wouldn’t have to start over.</p>
+        <p class="intro-note">I also manage Google Ads campaigns. Outside of work, I build <a href="#projects">small tools</a> and take landscape and macro photographs.</p>
       </section>
 
       <section id="work" aria-labelledby="work-heading">
@@ -237,7 +219,7 @@
           <article class="job">
             <h3>National Veteran Support <span>· Marketing Director</span></h3>
             <span class="job-date">2019 – 2021</span>
-            <p>Promoted from Community Liaison within months. Moved outreach from in-person to digital during COVID-19, set up and integrated Zoho CRM, Google Ads and Analytics, and ran SEO, SEM and social media.</p>
+            <p>Promoted from Community Liaison within months. Moved outreach online during COVID-19. Integrated Zoho CRM, Google Ads and Google Analytics, and managed SEO/SEM and social media.</p>
           </article>
           <article class="job">
             <h3>Hangers Cleaners <span>· Assistant Manager</span></h3>
@@ -295,6 +277,7 @@
           <dt>service</dt><dd>De-escalation, phone, text, email and in-person support, training new hires, vendor relationships</dd>
           <dt>support</dt><dd>Remote troubleshooting, hardware installs, ticketing, documentation · iOS, Android, Windows, macOS, Linux</dd>
           <dt>systems</dt><dd>Zendesk, Salesforce, RingCentral, 3CX, Microsoft Office and Teams, Google Workspace</dd>
+          <dt>marketing</dt><dd>Google Ads, Google Analytics, SEO/SEM, Zoho CRM and social media</dd>
           <dt>code</dt><dd>Python, JavaScript, HTML/CSS, Git</dd>
           <dt>education</dt><dd>A.S. in STEM, Los Angeles Pierce College, 2023</dd>
         </dl>
@@ -336,10 +319,7 @@
 
       <section id="contact" aria-labelledby="contact-heading">
         <h2 id="contact-heading"><span class="path-root">~/</span>contact</h2>
-        <p class="lead">For employment opportunities, project questions or anything else, feel free to get in touch. My resume is available on request.</p>
-        <!-- Once your public address is ready, replace both placeholders and uncomment:
-        <a class="public-email" href="mailto:YOUR_PUBLIC_ADDRESS">YOUR_PUBLIC_ADDRESS</a>
-        -->
+        <p class="lead">Have a question about my experience or projects? Send me a message here. To request my resume, just write “resume” in the message box.</p>
         <form class="cf" id="cf" action="https://formspree.io/f/mnpvdbpd" method="POST">
           <fieldset class="cf-grid" aria-label="Send a message">
             <label for="contact-name">Name<input id="contact-name" name="name" autocomplete="name" required maxlength="200"></label>
@@ -396,7 +376,10 @@
           if (section.getBoundingClientRect().top <= threshold) current = index;
         });
         if (window.scrollY > 0 && window.scrollY + window.innerHeight >= document.documentElement.scrollHeight - 4) {
-          current = navigation.length - 1;
+          // More than one anchor can land at the same scroll position on tall screens.
+          const target = navigation.findIndex(({ link }) => link.hash === location.hash);
+          current = target >= 0 && navigation[target].section.getBoundingClientRect().top >= 0
+            ? target : navigation.length - 1;
         }
         navigation.forEach(({ link }, index) => {
           if (index === current) link.setAttribute('aria-current', 'location');
@@ -412,6 +395,7 @@
       }
       window.addEventListener('scroll', scheduleNavigation, { passive: true });
       window.addEventListener('resize', scheduleNavigation);
+      window.addEventListener('hashchange', scheduleNavigation);
       window.addEventListener('load', scheduleNavigation);
       updateNavigation();
 
