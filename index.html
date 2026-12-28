@@ -11,6 +11,12 @@
   <meta property="og:type" content="website">
   <meta property="og:title" content="Andrew Sussman — Customer Service, IT Support &amp; Marketing">
   <meta property="og:description" content="Los Angeles · Open to remote work. Customer service, IT support, digital marketing, and software projects.">
+  <meta property="og:url" content="https://als93.github.io/">
+  <meta property="og:image" content="https://als93.github.io/og.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Andrew Sussman. Customer service, IT support and marketing. Los Angeles, open to remote roles.">
+  <meta name="twitter:card" content="summary_large_image">
   <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='10' fill='%23101210'/%3E%3Cpath d='m15 21 12 11-12 11m20 0h14' stroke='%23a4c995' stroke-width='5' fill='none'/%3E%3C/svg%3E">
   <style>
     :root {
@@ -51,8 +57,8 @@
     .resume:hover, footer a:hover { color: var(--accent-hover); }
     .button { display: inline-flex; justify-content: center; align-items: center; min-height: 44px; padding: 9px 15px; color: var(--bg); background: var(--accent); border: 1px solid var(--accent); border-radius: 4px; font-size: 14px; font-weight: 600; line-height: 1.4; text-decoration: none; }
     .button:hover { background: var(--accent-hover); border-color: var(--accent-hover); }
-    .status { display: flex; align-items: center; gap: 8px; margin-top: 14px; color: var(--accent); font-size: 14px; }
-    .status-dot { flex: 0 0 7px; height: 7px; border-radius: 50%; background: currentColor; }
+    .status { display: flex; gap: 8px; margin-top: 14px; color: var(--accent); font-size: 14px; line-height: 1.5; }
+    .status-dot { flex: 0 0 7px; height: 7px; margin-top: 7px; border-radius: 50%; background: currentColor; }
     .section-nav { display: grid; gap: 3px; margin-top: 16px; padding-top: 18px; border-top: 1px solid var(--line); }
     .section-nav a { display: flex; align-items: center; min-height: 35px; padding: 4px 8px 4px 14px; color: var(--muted); font: 13px/1.6 var(--mono); text-decoration: none; overflow-wrap: anywhere; }
     .section-nav a:hover { color: var(--ink); }
@@ -176,6 +182,31 @@
     @media screen and (pointer: coarse) {
       .project-links a, .section-nav a, footer a, .resume { min-height: 44px; }
     }
+    @media print {
+      @page { margin: 14mm; }
+      :root { color-scheme: light; --bg: #fff; --surface: #fff; --ink: #111; --text: #222; --muted: #444; --accent: #222; --line: #bbb; }
+      .skip-link, .prompt, .contact-links, .section-nav, .cf, .request-note, .cursor, .project-links span, .repo-link svg, footer { display: none !important; }
+      .layout { display: block; max-width: none; padding: 0; zoom: .84; }
+      .sidebar { position: static; margin-bottom: 14px; padding-bottom: 12px; border-bottom: 1px solid var(--line); }
+      .role, .location, .status { display: inline; margin: 0; }
+      .location::before, .status::before { content: " · "; }
+      .status-dot { display: none; }
+      section { margin-bottom: 20px; }
+      #projects { break-before: page; }
+      h2 { margin-bottom: 9px; break-after: avoid; }
+      dl { gap: 5px 16px; }
+      .headline { font-size: 20px; }
+      .job { padding: 9px 0; break-inside: avoid; }
+      .cards { display: block; }
+      .card { margin-bottom: 9px; break-inside: avoid; }
+      .card-header { padding: 6px 12px; border-bottom: 1px solid var(--line); }
+      .card-body { gap: 4px; padding: 7px 12px; }
+      .tag { color: var(--muted); }
+      .project-links a { min-height: 0; text-decoration: none; }
+      .project-links .repo-link { justify-content: flex-start; }
+      .project-links .repo-link::after { content: attr(href); }
+      #contact .lead::after { content: " Use the form at als93.github.io."; }
+    }
     @media (forced-colors: active) {
       :focus-visible { outline-color: Highlight; }
     }
@@ -194,7 +225,7 @@
       <h1>Andrew Sussman</h1>
       <p class="role">Customer service, IT support, &amp; marketing</p>
       <p class="location">Los Angeles, CA</p>
-      <p class="status"><span class="status-dot" aria-hidden="true"></span>Open to remote roles</p>
+      <p class="status"><span class="status-dot" aria-hidden="true"></span>Open to remote customer service, help desk and IT support roles</p>
       <div class="contact-links">
         <a class="button" href="#contact">Contact me</a>
         <a class="resume" href="#contact" id="resume-link">Request my resume</a>
@@ -240,7 +271,7 @@
         </article>
         <article class="job">
           <h3>Assistant Manager <span><span class="sep" aria-hidden="true">· </span>Hangers Cleaners</span></h3>
-          <span class="job-date">2010 – 2019</span>
+          <span class="job-date">2010 – 2018</span>
           <div class="job-context">Marina del Rey, CA · in-person</div>
           <p>Started as a delivery driver and became assistant manager. Resolved escalated complaints, trained new hires, scheduled shifts and built the company website.</p>
         </article>
@@ -264,14 +295,14 @@
         <!-- Copy a card to add another project. -->
         <div class="cards">
           <article class="card card-wide" style="--card-accent: #9ab9d6">
-            <header class="card-header"><h3>LookOut</h3><span class="tag">release pending</span></header>
+            <header class="card-header"><h3>LookOut</h3><span class="tag">live</span></header>
             <div class="card-body">
               <p>A map of public outdoor cameras across western North America, including feeds from the FAA, National Park Service and USGS. LookOut Studio offers panorama-style live views and adjustable time-lapses from available historical imagery.</p>
               <p class="detail">Rule-based scripts discover cameras, check for duplicates and help preserve selected imagery through the Internet Archive.</p>
               <p class="meta">JavaScript · Python</p>
               <div class="project-links">
                 <a href="https://als93.github.io/LookOut/" aria-label="Open app: LookOut">Open app<span aria-hidden="true">&nbsp;↗</span></a>
-                <a class="repo-link" href="https://github.com/als93/LookOut" aria-label="LookOut development repository on GitHub" title="LookOut development repository on GitHub"><svg aria-hidden="true" focusable="false"><use href="#github-icon"/></svg><span aria-hidden="true">&nbsp;↗</span></a>
+                <a class="repo-link" href="https://github.com/als93/LookOut" aria-label="View code for LookOut on GitHub" title="View code for LookOut on GitHub"><svg aria-hidden="true" focusable="false"><use href="#github-icon"/></svg><span aria-hidden="true">&nbsp;↗</span></a>
               </div>
             </div>
           </article>
@@ -291,7 +322,7 @@
             <header class="card-header"><h3>Microsco.py</h3><span class="tag">Linux</span></header>
             <div class="card-body">
               <p>A desktop application for USB microscopy with live viewing, image capture and calibrated measurements.</p>
-              <p class="detail">Focus stacking combines photos taken at different focal depths into one sharper image. Windows and macOS support is awaiting testing.</p>
+              <p class="detail">Focus stacking combines photos taken at different focal depths into one sharper image.</p>
               <p class="meta">Python · Qt · OpenCV</p>
               <div class="project-links">
                 <a class="repo-link" href="https://github.com/als93/Microsco.py" aria-label="View code for Microsco.py on GitHub" title="View code for Microsco.py on GitHub"><svg aria-hidden="true" focusable="false"><use href="#github-icon"/></svg><span aria-hidden="true">&nbsp;↗</span></a>
@@ -302,7 +333,7 @@
             <header class="card-header"><h3>SuperScroll</h3><span class="tag">Firefox · Chrome</span></header>
             <div class="card-body">
               <p>A browser extension that automatically scrolls webpages and clicks buttons to load additional content.</p>
-              <p class="detail">Handles infinite scroll and detects buttons in 11 languages. Available on Firefox Add-ons, with source installation for Chrome.</p>
+              <p class="detail">Handles infinite scroll and detects “Load more” buttons in nine languages. Available on Firefox Add-ons, with source installation for Chrome.</p>
               <p class="meta">JavaScript</p>
               <div class="project-links">
                 <a href="https://addons.mozilla.org/en-US/firefox/addon/superscroll/" aria-label="SuperScroll on Firefox Add-ons">Firefox Add-ons<span aria-hidden="true">&nbsp;↗</span></a>
@@ -314,10 +345,12 @@
             <header class="card-header"><h3>Dimmer Switch</h3><span class="tag">GNOME 51</span></header>
             <div class="card-body">
               <p>A GNOME Shell extension that adds individual and combined monitor brightness controls to Quick Settings.</p>
-              <p class="detail">Supports hardware brightness control through DDC/CI, with software dimming when hardware controls are unavailable.</p>
+              <p class="detail">Supports hardware brightness control through DDC/CI, with software dimming when hardware controls are unavailable. Awaiting review on GNOME Extensions.</p>
               <p class="meta">JavaScript · GNOME Shell</p>
               <div class="project-links">
+                <!-- Once GNOME approves it, remove "Awaiting review" above and restore this link:
                 <a href="https://extensions.gnome.org/extension/12357/dimmer-switch/" aria-label="Dimmer Switch on GNOME Extensions">GNOME Extensions<span aria-hidden="true">&nbsp;↗</span></a>
+                -->
                 <a class="repo-link" href="https://github.com/als93/dimmer-switch" aria-label="View code for Dimmer Switch on GitHub" title="View code for Dimmer Switch on GitHub"><svg aria-hidden="true" focusable="false"><use href="#github-icon"/></svg><span aria-hidden="true">&nbsp;↗</span></a>
               </div>
             </div>
